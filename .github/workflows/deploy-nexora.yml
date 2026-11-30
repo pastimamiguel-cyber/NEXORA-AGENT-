@@ -17,6 +17,6 @@ jobs:
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          accountId: 9d4ff7595d93a769f200e1e87d09516e
           command: deploy
           workingDirectory: .

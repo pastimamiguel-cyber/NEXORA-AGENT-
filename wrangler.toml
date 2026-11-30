@@ -1,0 +1,14 @@
+name = "nexora-core-api"
+main = "worker/src/index.js"
+compatibility_date = "2026-11-29"
+
+[[d1_databases]]
+binding = "NEXORA_DB"
+database_name = "nexora-core"
+database_id = "53661b7b-a631-483a-baaa-24cc2e5b6ecb"
+
+[[kv_namespaces]]
+binding = "NEXORA_CONFIG"
+id = "c358b929f8e54e1aa70ab49bd5a3fdfe"
+
+# NEXORA_SYNC_TOKEN remains a Cloudflare secret. Never add its value here.

@@ -6,8 +6,8 @@ The repository is the version-controlled source for the NEXORA Core API. Cloudfl
 
 In GitHub repository Settings:
 1. Open Secrets and variables → Actions.
-2. Add repository secret `CLOUDFLARE_API_TOKEN` with a Cloudflare API token scoped to this account and Workers deployment permissions.
-3. Add repository variable `CLOUDFLARE_ACCOUNT_ID` with the Cloudflare account ID shown in the Cloudflare dashboard.
+2. Add repository secret `CLOUDFLARE_API_TOKEN` with a Cloudflare API token scoped to this account and the existing Worker.
+3. The Cloudflare account ID is already set in the deployment workflow; it does not need to be added as a GitHub variable.
 
 Never paste the API token into chat, source files, commits, or workflow logs.
 

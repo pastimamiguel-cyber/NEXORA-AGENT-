@@ -1,0 +1,45 @@
+{
+  "name": "NEXORA OS",
+  "version": "0.1.0",
+  "command_center": [
+    "ChatGPT",
+    "Codex"
+  ],
+  "infrastructure": [
+    "GitHub",
+    "Cloudflare",
+    "Vercel",
+    "Activepieces",
+    "Buffer"
+  ],
+  "divisions": [
+    "Web & Software Development",
+    "AI & Business Automation",
+    "Digital Products & Publishing",
+    "Digital Marketing & Social Media",
+    "Creative Design & Branding",
+    "E-commerce & Digital Commerce",
+    "Virtual Assistance & Business Operations",
+    "Education & EdTech",
+    "Cybersecurity & Digital Intelligence",
+    "Web3 & Blockchain Services"
+  ],
+  "governance": {
+    "require_human_approval_for": [
+      "external_outreach",
+      "public_publishing",
+      "client_commitments",
+      "client_delivery",
+      "financial_actions"
+    ],
+    "prohibit_secret_commits": true,
+    "prohibit_fabricated_activity": true,
+    "record_audit_events": true,
+    "payment_handling": "NEXORA must not custody or access customer funds; use approved third-party payment providers and user-controlled accounts."
+  },
+  "runtime": {
+    "scheduled_execution_enabled": false,
+    "target_daily_hours": 8,
+    "status": "not_verified"
+  }
+}
